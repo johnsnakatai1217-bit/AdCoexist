@@ -21,9 +21,9 @@ AdCoexist does the same for replacers, so they can be used together and managed 
 
 ### Requirements
 
-- Cyberpunk 2077 2.5
-- [RED4ext](https://docs.red4ext.com/getting-started/installing-red4ext) 1.31.1+
-- [TweakXL](https://github.com/psiberx/cp2077-tweak-xl) 1.12.2+
+- Cyberpunk 2077 2.51
+- [RED4ext](https://docs.red4ext.com/getting-started/installing-red4ext) 1.32.0+
+- [TweakXL](https://github.com/psiberx/cp2077-tweak-xl) 1.13.0+
 
 ### Recommended
 
